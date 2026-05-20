@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://votre-utilisateur.github.io/renovation-salle-de-bain/sitemap.xml

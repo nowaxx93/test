@@ -1,0 +1,20 @@
+# Bain Rénov’ — Rénovation salle de bain à [Ville]
+
+## Résumé
+Bain Rénov’ est une entreprise spécialisée dans la rénovation complète de salle de bain à [Ville] et alentours. Elle réalise les projets clé en main : conception, démolition, plomberie, douche à l’italienne, carrelage, meuble vasque, salle de bain PMR/senior et finitions.
+
+## Services principaux
+- Rénovation complète de salle de bain
+- Création de douche à l’italienne
+- Remplacement de baignoire par douche
+- Pose de carrelage et faïence
+- Plomberie sanitaire
+- Aménagement PMR et senior
+
+## Zone d’intervention
+[Ville], [Commune 1], [Commune 2], [Commune 3], [Département].
+
+## Contact
+Téléphone : +33 6 00 00 00 00
+Email : contact@votre-domaine.fr
+Site : https://votre-utilisateur.github.io/renovation-salle-de-bain/
